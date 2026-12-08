@@ -6,12 +6,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fff8f5">
 
-  <title>A Little Message For You</title>
+  <title>A Little Message For Anindya</title>
 
+  <!-- FAVICON -->
+  <link rel="icon" href="data:,">
+
+  <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -30,6 +36,7 @@
     <span id="musicIcon">♫</span>
     <span id="musicText">Music</span>
   </button>
+
 
   <!-- OPENING -->
   <section class="screen active" id="opening">
@@ -152,9 +159,15 @@
           id="memoryVideo"
           controls
           playsinline
+          webkit-playsinline
           preload="metadata"
+          poster="assets/images/photo1.jpg"
         >
-          <source src="assets/video/memory.mp4" type="video/mp4">
+          <source
+            src="assets/video/memory.mp4"
+            type="video/mp4"
+          >
+
           Browser kamu tidak mendukung video.
         </video>
 
@@ -163,6 +176,11 @@
       <p class="body-text">
         Mungkin cuma sebuah video sederhana,
         tetapi ada cerita di baliknya.
+      </p>
+
+      <p id="videoError" class="video-error" hidden>
+        Video tidak dapat diputar. Periksa koneksi
+        atau format file video.
       </p>
 
       <button class="text-btn" onclick="nextScreen('apology')">
@@ -268,6 +286,7 @@
   </section>
 
 
+  <!-- JAVASCRIPT -->
   <script src="script.js"></script>
 
 </body>
