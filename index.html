@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f5">
+
+  <title>A Little Message For You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/background.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- FLOATING PARTICLES -->
+  <div class="particles" id="particles"></div>
+
+  <!-- MUSIC BUTTON -->
+  <button class="music-control" id="musicControl" type="button">
+    <span id="musicIcon">♫</span>
+    <span id="musicText">Music</span>
+  </button>
+
+  <!-- OPENING -->
+  <section class="screen active" id="opening">
+
+    <div class="opening-content">
+
+      <div class="big-heart">♡</div>
+
+      <p class="eyebrow">A LITTLE MESSAGE FOR YOU</p>
+
+      <h1>Hai, Anin<span>.</span></h1>
+
+      <p class="subtitle">
+        Ada sedikit sesuatu yang ingin aku sampaikan.
+        Tidak panjang kok... mungkin.
+      </p>
+
+      <button class="main-btn" onclick="startStory()">
+        Buka pesannya <span>♡</span>
+      </button>
+
+      <p class="tiny-note">
+        Made by Dika with all sincerity.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- INTRO -->
+  <section class="screen" id="intro">
+
+    <div class="content">
+
+      <p class="eyebrow">FIRST OF ALL</p>
+
+      <h2>Tenang, ini bukan<br><i>surat tagihan.</i></h2>
+
+      <p class="body-text">
+        Wkwkw. Aku cuma ingin menyampaikan
+        sesuatu yang mungkin sudah lama
+        ingin aku katakan.
+      </p>
+
+      <p class="body-text">
+        Jadi, luangkan sedikit waktumu
+        untuk membaca ini, ya.
+      </p>
+
+      <button class="text-btn" onclick="nextScreen('memories')">
+        Lanjut baca <span>→</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- PHOTO MEMORIES -->
+  <section class="screen" id="memories">
+
+    <div class="content wide">
+
+      <p class="eyebrow">LITTLE PIECES OF MEMORIES</p>
+
+      <h2>Beberapa hal yang<br><i>pernah menjadi cerita.</i></h2>
+
+      <div class="photo-gallery">
+
+        <div class="photo-card card-one">
+          <img src="assets/images/photo1.jpg" alt="Memory 1">
+          <p>U are very beautiful ♡</p>
+        </div>
+
+        <div class="photo-card card-two">
+          <img src="assets/images/photo2.jpg" alt="Memory 2">
+          <p>Still a memory ♡</p>
+        </div>
+
+        <div class="photo-card card-three">
+          <img src="assets/images/photo3.jpg" alt="Memory 3">
+          <p>One little memory ♡</p>
+        </div>
+
+        <div class="photo-card card-four">
+          <img src="assets/images/photo4.jpg" alt="Memory 4">
+          <p>I Miss You So Bad ♡</p>
+        </div>
+
+      </div>
+
+      <p class="body-text">
+        Tidak semua hal harus kembali,
+        tetapi beberapa kenangan memang
+        layak untuk dihargai.
+      </p>
+
+      <button class="text-btn" onclick="goToVideo()">
+        Ada satu kenangan lagi <span>→</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- VIDEO MEMORY -->
+  <section class="screen" id="videoMemory">
+
+    <div class="content video-content">
+
+      <p class="eyebrow">A LITTLE MEMORY</p>
+
+      <h2>Some moments<br><i>deserve to stay.</i></h2>
+
+      <div class="video-frame">
+
+        <video
+          id="memoryVideo"
+          controls
+          playsinline
+          preload="metadata"
+        >
+          <source src="assets/video/memory.mp4" type="video/mp4">
+          Browser kamu tidak mendukung video.
+        </video>
+
+      </div>
+
+      <p class="body-text">
+        Mungkin cuma sebuah video sederhana,
+        tetapi ada cerita di baliknya.
+      </p>
+
+      <button class="text-btn" onclick="nextScreen('apology')">
+        Lanjutkan <span>→</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- APOLOGY -->
+  <section class="screen" id="apology">
+
+    <div class="content">
+
+      <p class="eyebrow">A SINCERE APOLOGY</p>
+
+      <h2>I'm truly<br><i>sorry.</i></h2>
+
+      <div class="letter">
+
+        <p>
+          Abang ingin minta maaf untuk segala
+          hal yang pernah abang lakukan,
+          untuk perkataan yang mungkin
+          menyakitkan, dan sikap yang
+          mungkin membuatmu kecewa.
+        </p>
+
+        <p>
+          Abang sadar kata maaf tidak bisa
+          menghapus apa yang sudah terjadi.
+          Abang juga tidak ingin mencari alasan
+          untuk membenarkan kesalahanku.
+        </p>
+
+        <p>
+          Abang hanya ingin kamu tahu bahwa
+          abang menyesal dan abang menghargai
+          semua hal baik yang pernah ada.
+        </p>
+
+        <p>
+          Mungkin abang tidak bisa mengubah
+          masa lalu, tetapi abang bisa belajar
+          dari semua yang pernah terjadi.
+        </p>
+
+      </div>
+
+      <button class="text-btn" onclick="nextScreen('final')">
+        Terakhir, satu hal lagi <span>→</span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- FINAL -->
+  <section class="screen" id="final">
+
+    <div class="content">
+
+      <div class="final-heart">♡</div>
+
+      <p class="eyebrow">A LITTLE WISH</p>
+
+      <h2>Take care,<br><i>stranger.</i></h2>
+
+      <p class="body-text">
+        Dek... Jangan lupa bahagia, jangan sering
+        begadang, dan jangan lupa makan.
+      </p>
+
+      <p class="body-text">
+        Ini bukan perintah, kok.
+        Cuma pesan dari seseorang yang
+        pernah peduli dan masih berharap
+        kamu selalu baik-baik saja.
+      </p>
+
+      <p class="body-text">
+        Aku nggak tahu bagaimana akhirnya,
+        tetapi terima kasih karena pernah
+        menjadi bagian dari cerita abang.
+        abang akan selalu berubah menjadi lebih baik untukmu dek,
+        maafin abang dan tunggu abang ya dekk
+      </p>
+
+      <p class="signature">
+        With sincerity,<br>
+        <i>Someone from your past.</i>
+      </p>
+
+      <p class="tiny-note">
+        Thank you for reading until the end ♡
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
